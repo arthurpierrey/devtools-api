@@ -1,0 +1,10 @@
+{
+  "name": "devtools-api",
+  "version": "1.0.0",
+  "description": "Paid developer tools API — JSON, Hash, UUID, QR, Password generation",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  }
+}
