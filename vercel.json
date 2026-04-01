@@ -8,8 +8,5 @@
         { "key": "Access-Control-Allow-Headers", "value": "Content-Type, X-API-Key" }
       ]
     }
-  ],
-  "rewrites": [
-    { "source": "/", "destination": "/api/index" }
   ]
 }
